@@ -2,7 +2,7 @@
 
 API REST desarrollada con **Spring Boot** para gestionar colecciones de cartas del juego de cartas coleccionables (TCG) de One Piece. Los usuarios se registran, inician sesión y construyen sus propias colecciones. Los administradores mantienen el catálogo de cartas y sets.
 
-La autenticación y la autorización se basan en **JWT**, que viaja en una cookie.
+La autenticación y la autorización se basan en **JWT**, que viaja en una cookie. Este proyecto se hizo para la asignatura Desarrollo en entorno servidor de 2º DAW.
 
 ## Índice
 
